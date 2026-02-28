@@ -1,5 +1,3 @@
-# What this file does: Explains the pipeline and how to run and verify it.
-
 ## airflow-api-to-postgres-demo
 
 A minimal Apache Airflow demo: one DAG that pulls JSON from an API, converts it to CSV, loads it into Postgres, and checks the row count.
