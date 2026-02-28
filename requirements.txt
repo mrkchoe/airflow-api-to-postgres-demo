@@ -1,0 +1,2 @@
+# What this file does: Lists Python packages used by this project. For Docker, requests is installed via _PIP_ADDITIONAL_REQUIREMENTS in docker-compose.
+requests>=2.28.0
